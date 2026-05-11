@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Items CRUD</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Items Management</h1>
+        
+        <div class="form-section">
+            <h2>Add New Item</h2>
+            <form id="itemForm">
+                <input type="text" id="name" placeholder="Name" required>
+                <input type="text" id="description" placeholder="Description" required>
+                <input type="number" id="price" placeholder="Price" step="0.01" required>
+                <button type="submit">Add Item</button>
+            </form>
+        </div>
+
+        <div class="items-section">
+            <h2>Items List</h2>
+            <div id="itemsList"></div>
+        </div>
+
+        <div class="todo-section">
+            <h2>Todo List Example</h2>
+            <p>This shows how to use the CRUD system:</p>
+            <ul>
+                <li>create new items (POST)</li>
+                <li>modify it (PUT)</li>
+                <li>remove items (DELETE)</li>
+                <li>items are loaded automatically when page loads (GET)</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
